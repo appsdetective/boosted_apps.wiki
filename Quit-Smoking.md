@@ -21,16 +21,10 @@ Health & Fitness Charts
 
 <img width="1150" alt="Screenshot 2022-05-29 at 13 37 42" src="https://user-images.githubusercontent.com/106472177/170866094-50f748e1-fa6e-44e5-b691-fb9a6dd39ea4.png">
 
+3. France (here is the Appstore algorithm detected the boost for keyword "arrêter de fumer" or Kwit just wrote a complaint)
 
-3. Australia
+<img width="1150" alt="Screenshot 2022-05-29 at 13 46 29" src="https://user-images.githubusercontent.com/106472177/170866369-8fbb1c9d-b860-481d-9f3c-a2d76db77861.png">
 
-<img width="1150" alt="Australia" src="https://user-images.githubusercontent.com/106472177/170865529-9743c45e-01a5-4036-b663-5a2d56181655.png">
-
-4. Canada
-
-<img width="1150" alt="Screenshot 2022-05-29 at 13 26 02" src="https://user-images.githubusercontent.com/106472177/170865570-7d43fb41-8259-43b7-8841-417b99f7e1f0.png">
-
-5. UK
 
 
 
