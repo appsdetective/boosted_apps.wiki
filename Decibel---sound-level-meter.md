@@ -13,4 +13,8 @@ This app boosted keywords in France, Germany, Italy & South Korea.
 3. Italy
 
 <img width="1144" alt="Screenshot 2022-05-29 at 16 43 46" src="https://user-images.githubusercontent.com/106472177/170875306-56b4f80d-688f-4716-85c7-a8c9df75ef33.png">
+
+4. South Korea
+
+<img width="1151" alt="Screenshot 2022-05-29 at 16 48 00" src="https://user-images.githubusercontent.com/106472177/170875532-813820cc-5d22-445d-aa67-c55bf881085c.png">
  
