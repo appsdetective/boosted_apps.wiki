@@ -7,5 +7,10 @@ This App was boosted in keywords.
 
 <img width="1157" alt="Screenshot 2022-05-29 at 17 13 45" src="https://user-images.githubusercontent.com/106472177/170876761-a1835145-89db-406c-bf5b-f49073942fa1.png">
 
-2. 
+2. Australia
+
+<img width="1147" alt="Screenshot 2022-05-29 at 17 15 18" src="https://user-images.githubusercontent.com/106472177/170876852-49eb2996-3a86-48f3-ac3b-24ee0c204f5d.png">
+
+3. Canada
+
 
