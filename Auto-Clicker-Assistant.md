@@ -1,0 +1,1 @@
+[Auto Clicker Assistant](https://apps.apple.com/US/app/id1601460545?l=en)
