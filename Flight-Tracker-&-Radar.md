@@ -1,6 +1,6 @@
 [Flight Tracker & Radar](https://apps.apple.com/US/app/id1610743209?l=en)
 
-This app were boosted in all Tier-1 Geo except USA. I will show you just some examples.
+This app was boosted in all Tier-1 Geo except USA. I will show you just some examples.
 
 1. Germany
 <img width="1152" alt="Screenshot 2022-05-29 at 16 57 48" src="https://user-images.githubusercontent.com/106472177/170875995-7778d476-8029-4ccd-a8bc-4d1faa8f5c61.png">
