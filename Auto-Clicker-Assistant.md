@@ -2,6 +2,8 @@
 
 For this app hundreds of keywords were boosted in big number of Tier-1 countries USA included.
 
+Examples:
+
 1. USA
 <img width="1156" alt="Screenshot 2022-05-29 at 18 03 18" src="https://user-images.githubusercontent.com/106472177/170879332-f5d39384-4aac-49b4-acba-c34f2f1f6830.png">
 
